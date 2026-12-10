@@ -1,0 +1,22 @@
+
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary: #2563EB;
+  --color-sidebar: #172A55;
+
+  /* Backgrounds */
+  --color-background: #F5F7FF;
+  --color-surface: #FFFFFF;
+
+  /* Financial */
+  --color-income: #16A36A;
+  --color-expense: #F04452;
+  --color-warning: #F59E0B;
+
+  /* Text */
+  --color-heading: #172554;
+  --color-text: #475569;
+  --color-muted: #64748B;
+}
