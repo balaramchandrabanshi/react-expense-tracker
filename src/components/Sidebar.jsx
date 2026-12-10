@@ -6,7 +6,7 @@ import { RiHomeLine, RiMenuLine, RiAddLargeLine, RiSettings4Line, RiLogoutBoxRLi
 
 const Sidebar = () => {
   return (
-    <div className='w-50 min-h-screen bg-sidebar py-3 px-2.5'>
+    <div className='w-56 min-h-screen bg-sidebar py-3 px-2.5'>
 
         <div className='flex items-center flex-col'>
             <img src={logo} width={"120px"} alt="" />
