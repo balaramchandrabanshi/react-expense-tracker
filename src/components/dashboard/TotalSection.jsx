@@ -1,13 +1,13 @@
 import { RiArrowUpLine } from "@remixicon/react";
-import wallet from "../assets/wallet.png";
-import totalScale from "../assets/totalScale.png";
-import expenses from "../assets/expenses.png";
+import wallet from "../../assets/wallet.png";
+import totalScale from "../../assets/totalScale.png";
+import expenses from "../../assets/expenses.png";
 
 
 const TotalSection = () => {
   return (
     <div className="flex justify-between flex-wrap gap-3 mt-4">
-      <div className="bg-surface w-96 flex items-center gap-5 px-6 py-3 rounded-xl  ">
+      <div className="bg-surface w-96 flex items-center flex-1 gap-5 px-6 py-3 rounded-xl  ">
         <div className="w-12 h-12 rounded-full object-center bg-blue-400">
           <img src={wallet} alt="" />
         </div>
@@ -23,7 +23,7 @@ const TotalSection = () => {
         </div>
       </div>
 
-      <div className="bg-surface w-96 flex items-center gap-5 px-6 py-3 rounded-xl  ">
+      <div className="bg-surface w-96 flex items-center flex-1 gap-5 px-6 py-3 rounded-xl  ">
         <div className="w-12 h-12 rounded-full object-center bg-yellow-400">
           <img src={totalScale} alt="" />
         </div>
@@ -40,7 +40,7 @@ const TotalSection = () => {
       </div>
 
 
-      <div className="bg-surface w-96 flex items-center gap-5 px-6 py-3 rounded-xl  ">
+      <div className="bg-surface w-96 flex items-center flex-1 gap-5 px-6 py-3 rounded-xl  ">
         <div className="w-12 h-12 rounded-full object-center bg-red-400">
           <img src={expenses} alt="" />
         </div>

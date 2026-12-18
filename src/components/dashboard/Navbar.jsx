@@ -1,5 +1,5 @@
 import { RiSunLine } from "@remixicon/react";
-import profileImg from '../assets/catProfile.png';
+import profileImg from '../../assets/catProfile.png';
 
 
 const Navbar = () => {

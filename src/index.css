@@ -29,3 +29,12 @@
 body {
   font-family: "Poppins", sans-serif;
 }
+
+.pieChart {
+  background: conic-gradient(
+  #3975ed 0% 40%,
+  #ef4d5b 40% 70%,
+  #35a879 70% 90%,
+  #f5a23b 90% 100%
+);
+}

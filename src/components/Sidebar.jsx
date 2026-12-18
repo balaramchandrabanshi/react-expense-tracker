@@ -17,7 +17,7 @@ const Sidebar = () => {
         <div className='mt-5 pb-8 border-b-2 border-b-blue-200'>
             <ul >
                 <li>
-                    <NavLink to="/dashboard" className={({isActive}) => `flex items-center gap-4 text-white font-medium px-1.5 py-2.5 rounded-lg ${isActive ? "bg-primary text-white" : "text-gray-400 hover:bg-primary hover:text-white"}`}><RiHomeLine />Dashboard</NavLink>
+                    <NavLink to="/" className={({isActive}) => `flex items-center gap-4 text-white font-medium px-1.5 py-2.5 rounded-lg ${isActive ? "bg-primary text-white" : "text-gray-400 hover:bg-primary hover:text-white"}`}><RiHomeLine />Dashboard</NavLink>
                     
                 </li>
                 <li className='py-1'>

@@ -1,6 +1,7 @@
-import Navbar from "./components/Navbar";
+import { Route, Routes } from "react-router-dom";
+import Dashboard from "./components/dashboard/Dashboard";
 import Sidebar from "./components/Sidebar";
-import TotalSection from "./components/TotalSection";
+import AddTransactions from "./components/AddTransactions"
 
 const App = () => {
   return (
@@ -10,8 +11,10 @@ const App = () => {
       </aside>
 
       <main className="flex-1 bg-background p-5">
-        <Navbar />
-        <TotalSection />
+        <Routes>
+          <Route path="/" element={<Dashboard />} />
+          <Route path="/addTransactions" element={<AddTransactions />} />
+        </Routes>
       </main>
     </div>
   );
